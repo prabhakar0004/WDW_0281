@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f2f0ed;
+  color: #292522;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.booking-card {
+  width: min(100%, 640px);
+  padding: 25px 30px 28px;
+  background: #fff;
+  border-top: 6px solid #71351f;
+  border-radius: 7px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.09);
+}
+
+h1 {
+  margin: 0 0 17px;
+  color: #63321f;
+  text-align: center;
+  font-size: 27px;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 15px;
+  padding: 13px 14px 15px;
+  border: 1px solid #d8d5d1;
+  border-radius: 9px;
+}
+
+legend {
+  padding: 0 6px;
+  color: #51453e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 15px;
+}
+
+.field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.field label {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 39px;
+  padding: 8px 10px;
+  border: 1px solid #aaa7a3;
+  border-radius: 6px;
+  background: #fff;
+  color: #292522;
+  font: inherit;
+  font-size: 13px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid rgba(133, 68, 42, 0.2);
+  border-color: #85442a;
+}
+
+.error {
+  margin-top: 4px;
+  color: #8c3f35;
+  font-size: 11px;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+button {
+  min-width: 88px;
+  padding: 10px 19px;
+  border: 0;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.book-button {
+  background: #813e25;
+  color: #fff;
+}
+
+.book-button:hover {
+  background: #69321e;
+}
+
+.reset-button {
+  background: #e9e6e2;
+  color: #292522;
+}
+
+.reset-button:hover {
+  background: #dcd7d1;
+}
+
+@media (max-width: 520px) {
+  .booking-card {
+    padding: 21px 17px 24px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+}
